@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ae5af3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Carte météo */
+.weather-card {
+    background-color: #5c8dff;
+    width: 300px;
+    border-radius: 16px;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Header */
+.header {
+    font-size: 18px;
+    padding: 15px;
+    background-color: #517df0;
+    text-align: left;
+}
+
+.back-arrow {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* Main */
+.main {
+    padding: 20px;
+}
+
+.weather-icon {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.temperature {
+    font-size: 64px;
+    font-weight: bold;
+}
+
+.description {
+    font-size: 22px;
+    margin-top: 5px;
+}
+
+.location {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Footer */
+.footer {
+    background-color: #496fdd;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 0;
+}
+
+.footer-box {
+    width: 50%;
+    border-right: 1px solid rgba(255,255,255,0.3);
+}
+
+.footer-box:last-child {
+    border-right: none;
+}
+
+.mini-icon {
+    width: 24px;
+    margin-bottom: 3px;
+}
+
+.footer-box span {
+    font-size: 18px;
+    font-weight: bold;
+}

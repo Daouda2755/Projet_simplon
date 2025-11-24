@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Météo Niort</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-card">
+
+        <div class="header">
+            <span class="back-arrow">←</span> Weather App
+        </div>
+
+        <div class="main">
+            <img src="sun.png" class="weather-icon" id="weather_icon" alt="icone soleil">
+            
+            <div class="temperature" id="temperature">--°C</div>
+            <div class="description" id="description">Chargement...</div>
+            <div class="location" id="location">Niort, FRANCE</div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-box">
+                <img src="thermo.png" class="mini-icon">
+                <span id="feels_like">--°C</span>
+                <p>Feels like</p>
+            </div>
+
+            <div class="footer-box">
+                <img src="humidity.png" class="mini-icon">
+                <span id="humidity">--%</span>
+                <p>Humidity</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="meteo.js"></script>
+</body>
+</html>
